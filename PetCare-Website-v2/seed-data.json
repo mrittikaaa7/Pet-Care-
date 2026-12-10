@@ -1,0 +1,131 @@
+{
+  "pets": [
+    {
+      "id": "pet-1",
+      "name": "Barnaby",
+      "species": "Dog",
+      "breed": "Golden Retriever",
+      "age": "3 yrs",
+      "weight": "29.4 kg",
+      "microchip": "985-112-004819",
+      "notes": "Loves morning trail walks; sensitive to chicken-based treats."
+    },
+    {
+      "id": "pet-2",
+      "name": "Mochi",
+      "species": "Cat",
+      "breed": "Scottish Fold",
+      "age": "2 yrs",
+      "weight": "4.3 kg",
+      "microchip": "985-112-009342",
+      "notes": "Indoor cat; annual joint & dental check recommended."
+    },
+    {
+      "id": "pet-3",
+      "name": "Pip",
+      "species": "Bird",
+      "breed": "Cockatiel",
+      "age": "1.5 yrs",
+      "weight": "0.09 kg",
+      "microchip": "RING-4421",
+      "notes": "Enjoys millet sprays and morning whistling sessions."
+    },
+    {
+      "id": "pet-4",
+      "name": "Clover",
+      "species": "Rabbit",
+      "breed": "Holland Lop",
+      "age": "2.5 yrs",
+      "weight": "1.8 kg",
+      "microchip": "985-112-007710",
+      "notes": "Unlimited timothy hay; check molar wear every 6 months."
+    }
+  ],
+  "appointments": [
+    {
+      "id": "apt-1",
+      "petId": "pet-1",
+      "title": "Annual Wellness & Booster Exam",
+      "vet": "Dr. Clara Morales",
+      "clinic": "Greenwood Veterinary Clinic",
+      "date": "2026-12-18",
+      "time": "10:30",
+      "status": "Upcoming",
+      "notes": "Bring fecal sample and current heartworm chew box."
+    },
+    {
+      "id": "apt-2",
+      "petId": "pet-2",
+      "title": "Dental Tartar Evaluation",
+      "vet": "Dr. Julian Park",
+      "clinic": "Harbor Feline Care",
+      "date": "2026-12-27",
+      "time": "14:15",
+      "status": "Upcoming",
+      "notes": "Fasting 4 hours prior to visit."
+    },
+    {
+      "id": "apt-3",
+      "petId": "pet-4",
+      "title": "RHDV2 Vaccination & Nail Trim",
+      "vet": "Dr. Clara Morales",
+      "clinic": "Exotic & Small Mammal Wing",
+      "date": "2026-11-14",
+      "time": "09:45",
+      "status": "Completed",
+      "notes": "Healthy weight and clean ears."
+    }
+  ],
+  "records": [
+    {
+      "id": "rec-1",
+      "petId": "pet-1",
+      "category": "Vaccination",
+      "title": "Rabies & DHPP Booster",
+      "date": "2026-01-15",
+      "nextDue": "2027-01-15",
+      "vet": "Dr. Clara Morales",
+      "notes": "No post-vaccine lethargy observed."
+    },
+    {
+      "id": "rec-2",
+      "petId": "pet-1",
+      "category": "Medication",
+      "title": "Simparica Trio (Monthly Preventative)",
+      "date": "2026-12-01",
+      "nextDue": "2027-01-01",
+      "vet": "Dr. Clara Morales",
+      "notes": "Administered with breakfast."
+    },
+    {
+      "id": "rec-3",
+      "petId": "pet-2",
+      "category": "Checkup",
+      "title": "Feline FVRCP & Blood Panel",
+      "date": "2026-09-20",
+      "nextDue": "2027-09-20",
+      "vet": "Dr. Julian Park",
+      "notes": "All kidney and thyroid markers well within normal range."
+    },
+    {
+      "id": "rec-4",
+      "petId": "pet-3",
+      "category": "Weight & Nutrition",
+      "title": "Avian Beak & Feather Wellness Check",
+      "date": "2026-10-12",
+      "nextDue": "2027-04-12",
+      "vet": "Dr. Elena Rostova",
+      "notes": "Transitioned 70% diet to Harrison’s pellet blend."
+    },
+    {
+      "id": "rec-5",
+      "petId": "pet-4",
+      "category": "Vaccination",
+      "title": "RHDV2 Annual Vaccine",
+      "date": "2026-11-14",
+      "nextDue": "2027-11-14",
+      "vet": "Dr. Clara Morales",
+      "notes": "Booster logged; next dose in 12 months."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PetCare — Thoughtful Care for Every Paw, Feather &amp; Whisker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="brand" onclick="navigate('home')">
+        <span class="brand-icon">🐾</span>
+        <span>PetCare</span>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" onclick="toggleMobileMenu()">☰</button>
+
+      <nav class="nav-links" id="navLinks">
+        <button class="nav-link" data-page="home" onclick="navigate('home')">Home</button>
+        <button class="nav-link" data-page="tips" onclick="navigate('tips')">Care tips</button>
+        <button class="nav-link" data-page="dashboard" onclick="navigate('dashboard')">Dashboard</button>
+        <button class="nav-link" data-page="pets" onclick="navigate('pets')">My pets</button>
+        <button class="nav-link" data-page="appointments" onclick="navigate('appointments')">Appointments</button>
+        <button class="nav-link" data-page="records" onclick="navigate('records')">Health records</button>
+      </nav>
+
+      <div class="nav-actions" id="navActions"></div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="appRoot"></main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <span class="footer-brand">🐾 PetCare</span> — Thoughtful care for every paw, feather and whisker.
+      </div>
+      <div>© 2026 PetCare · Pet health management · Local demo (browser-only data)</div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" onclick="handleBackdropClick(event)">
+    <div class="modal" id="modalContent"></div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
